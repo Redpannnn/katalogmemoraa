@@ -234,6 +234,14 @@ footer{background:var(--sage-deep); color:#F1EDE2; text-align:center; padding:cl
   .thumb .code{font-size:.66rem; margin-top:6px; letter-spacing:.03em}
   .thumb .mini{display:none}
   .thumb.sel::before{top:6px; right:6px}
+  /* 4) spesifikasi: grid 3 kolom x 3 baris, label di atas nilai (bukan tabel memanjang) */
+  .spec-wrap{overflow-x:visible; margin-top:18px}
+  table.specs{display:grid; grid-template-columns:repeat(3,1fr); gap:16px 12px; font-size:.8rem}
+  .specs tbody{display:contents}
+  .specs tr{display:flex; flex-direction:column; gap:4px}
+  .specs td{display:block; padding:0; border-bottom:none}
+  .specs td.l{padding:0; font-size:.68rem; letter-spacing:.04em; text-transform:none; font-weight:400}
+  .specs td.v{width:auto; text-align:left; font-weight:500}
 }
 </style>
 </head>
